@@ -26,6 +26,9 @@ https://raw.githubusercontent.com/contextarchitect/brand-assets/main/regrowth/pr
 | REF-011 | Conditioner-removebg.png | Conditioner cutout | None (packshot) |
 | REF-012 | Shampoo-removebg.png | Shampoo cutout | None (packshot) |
 | REF-013 | logo.png | Brand logo | N/A |
+| REF-014 | Serum-held-in-hand-scale.jpg | **Male hand holding the serum, whole bottle with dropper, beside its box** | Yes (hand + scale only) |
+
+REF-014 is an enlarged frame from a video. Use it for the serum's size in a hand and how it is held, never for its label or colour. The whole bottle, dropper included, is about half the height of the head of the person holding it.
 
 ## Reference selection guidance
 
@@ -33,7 +36,7 @@ Per the **Reference Image Scale Context Rule** in `nano-banana-prompting` and `g
 
 - **Scene includes people, objects, or environments alongside the product** → use a reference with Scene context = "Yes". Isolated packshots provide no scale information and the model will default to whatever size fills the frame.
 - **Scene is an isolated product shot, or the product is being composited onto a graphic layout** → isolated packshots (REF-001 through REF-006, REF-010 through REF-012) are correct.
-- **Scene depicts a male subject interacting with the product** → use REF-009 for hand/grip scale. No other male reference currently exists.
+- **Scene depicts a male subject interacting with the product** → use REF-009 for hand/grip scale of the large bottles, and REF-014 for the serum.
 - **Scene depicts a female subject interacting with the product** → use REF-007 or REF-008 for scene/scale context.
 
 If a required reference type is missing (e.g. a male lifestyle shot on a bathroom counter), note the gap in the prompt rather than substituting an isolated packshot. The Universal Product Appearance Rule still requires a product reference; the Scale Context Rule additionally requires that the reference match the scene.
