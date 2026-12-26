@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/contextarchitect/brand-assets/main/regrowth/pr
 | REF-013 | logo.png | Brand logo | N/A |
 | REF-014 | Serum-held-in-hand-scale.jpg | **Male hand holding the serum, whole bottle with dropper, beside its box** | Yes (hand + scale only) |
 
-REF-014 is an enlarged frame from a video. Use it for the serum's size in a hand and how it is held, never for its label or colour. The whole bottle, dropper included, is about half the height of the head of the person holding it.
+REF-014 is an enlarged frame from a video. Use it for the serum's size in a hand and how it is held, never for its label or colour. Do not write the product's size into a prompt: this picture shows it.
 
 ## Reference selection guidance
 
